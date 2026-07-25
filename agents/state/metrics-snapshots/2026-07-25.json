@@ -1,0 +1,48 @@
+{
+  "date": "2026-07-25",
+  "windowDays": 7,
+  "totals": { "article_view": 5, "affiliate_click": 0, "email_signup": 0 },
+  "byArticle": [
+    {
+      "path": "/gear/shelters/best-ultralight-trekking-pole-tents/",
+      "article_view": 2,
+      "affiliate_click": 0,
+      "ctr": 0,
+      "scroll_50_rate": 0.5,
+      "median_time_on_page_s": 28
+    },
+    {
+      "path": "/gear/water/best-backpacking-water-filters/",
+      "article_view": 1,
+      "affiliate_click": 0,
+      "ctr": 0,
+      "scroll_50_rate": null,
+      "median_time_on_page_s": 27
+    },
+    {
+      "path": "/gear/cooking/best-canister-stoves-backpacking/",
+      "article_view": 1,
+      "affiliate_click": 0,
+      "ctr": 0,
+      "scroll_50_rate": null,
+      "median_time_on_page_s": 28
+    },
+    {
+      "path": "/guides/how-to-fit-a-backpack/",
+      "article_view": 1,
+      "affiliate_click": 0,
+      "ctr": 0,
+      "scroll_50_rate": 0.75,
+      "median_time_on_page_s": 11
+    },
+    {
+      "path": "/guides/sleeping-bag-temperature-ratings-explained/",
+      "article_view": 0,
+      "affiliate_click": 0,
+      "ctr": 0,
+      "scroll_50_rate": null,
+      "median_time_on_page_s": null
+    }
+  ],
+  "notes": "Day 4 post-launch (site seeded 2026-07-21). Still negligible, still QA/dev traffic — not organic demand. 7d article_view=5 total (best-ultralight-trekking-pole-tents 2, how-to-fit-a-backpack 1, best-backpacking-water-filters 1, best-canister-stoves-backpacking 1, sleeping-bag-temperature-ratings-explained 0). Referrer split of the 5: 3 $direct, 2 github.com (i.e. clicks from the repo) — zero search/AI-assistant referrers. 0 affiliate_click, 0 email_signup. Supporting raw 7d counts: scroll_depth=65, time_on_page=7, $pageview=45. Events affiliate_click, comparison_table_sort, email_signup remain absent from the project taxonomy (never fired) — so ctr is 0 by absence of the numerator, not a measured 0. scroll_50_rate is computed as (scroll_depth events with percent>=50) / (scroll_depth events carrying that article_slug); it is derived from tiny samples — best-ultralight 1/2, how-to-fit 3/4 — and is statistically meaningless; 59 of 65 scroll_depth events carry no article_slug and could not be attributed. median_time_on_page_s is from a single time_on_page sample per slug (null where none). NOTE ON TRAFFIC-TYPE PROPERTY: $virt_traffic_type / $virt_is_bot returned taxonomy 'not found' warnings this run (they resolved cleanly on 2026-07-21) — the virtual-property enrichment may be lagging; article_view values still read as 'Regular' where present and no bot referrers appear, so the QA/dev read holds, but flagging the drift. Every metric remains orders of magnitude below the L-008 threshold (>=200 article_views/arm) required to judge anything; no experiment can be baselined honestly yet (see decision-log D-003, reaffirmed D-004). No active experiments to evaluate; 0 new experiments registered this run."
+}
