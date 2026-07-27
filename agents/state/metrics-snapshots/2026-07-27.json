@@ -1,0 +1,48 @@
+{
+  "date": "2026-07-27",
+  "windowDays": 7,
+  "totals": { "article_view": 5, "affiliate_click": 0, "email_signup": 0 },
+  "byArticle": [
+    {
+      "path": "/gear/shelters/best-ultralight-trekking-pole-tents/",
+      "article_view": 2,
+      "affiliate_click": 0,
+      "ctr": 0,
+      "scroll_50_rate": 0.5,
+      "median_time_on_page_s": 28
+    },
+    {
+      "path": "/gear/water/best-backpacking-water-filters/",
+      "article_view": 1,
+      "affiliate_click": 0,
+      "ctr": 0,
+      "scroll_50_rate": null,
+      "median_time_on_page_s": 27
+    },
+    {
+      "path": "/gear/cooking/best-canister-stoves-backpacking/",
+      "article_view": 1,
+      "affiliate_click": 0,
+      "ctr": 0,
+      "scroll_50_rate": null,
+      "median_time_on_page_s": 28
+    },
+    {
+      "path": "/guides/how-to-fit-a-backpack/",
+      "article_view": 1,
+      "affiliate_click": 0,
+      "ctr": 0,
+      "scroll_50_rate": 0.75,
+      "median_time_on_page_s": 11
+    },
+    {
+      "path": "/guides/sleeping-bag-temperature-ratings-explained/",
+      "article_view": 0,
+      "affiliate_click": 0,
+      "ctr": 0,
+      "scroll_50_rate": null,
+      "median_time_on_page_s": null
+    }
+  ],
+  "notes": "Day 6 post-launch (site seeded 2026-07-21). Volume remains negligible and consistent with QA/dev traffic: 5 article_views total over the 7d window (best-ultralight-trekking-pole-tents=2; best-backpacking-water-filters, best-canister-stoves-backpacking, how-to-fit-a-backpack=1 each; sleeping-bag-temperature-ratings-explained=0), 0 affiliate_click, 0 email_signup. All 5 article_views classified $virt_traffic_type=Regular (no bots). Supporting raw counts over the same window: scroll_depth=72, time_on_page=7, $pageview=48. Events affiliate_click, comparison_table_sort, email_signup remain ABSENT from the project taxonomy (never fired since launch) — confirmed via read-data-schema. ctr is 0 everywhere because affiliate_click has never fired. scroll_50_rate is computed from the scroll_depth milestone property `depth`: it is the fraction of an article's ATTRIBUTED scroll_depth events reaching depth>=50 (best-ultralight 1/2=0.5; how-to-fit-a-backpack 3/4=0.75), and null where an article had zero attributed scroll_depth events. This is event-based, not view-based, and unreliable at this volume: 66 of 72 scroll_depth events carry no article_slug and cannot be attributed. median_time_on_page_s is the median of the `seconds` property on that slug's time_on_page events (1 sample each), null where no sample exists. Every metric is 40x+ below the L-008 threshold (>=200 article_views per arm) required to baseline or judge any experiment; no honest experiment can be registered yet. PostHog reachable via project id 465974 (org Almura); HeavyHiker article_view/scroll_depth/time_on_page/$pageview events confirmed present. No active experiments to evaluate; 0 new experiments registered this run (see decision-log D-004)."
+}
