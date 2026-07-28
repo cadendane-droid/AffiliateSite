@@ -1,0 +1,48 @@
+{
+  "date": "2026-07-28",
+  "windowDays": 7,
+  "totals": { "article_view": 5, "affiliate_click": 0, "email_signup": 0 },
+  "byArticle": [
+    {
+      "path": "/gear/shelters/best-ultralight-trekking-pole-tents/",
+      "article_view": 2,
+      "affiliate_click": 0,
+      "ctr": 0,
+      "scroll_50_rate": 0.5,
+      "median_time_on_page_s": 28
+    },
+    {
+      "path": "/guides/how-to-fit-a-backpack/",
+      "article_view": 1,
+      "affiliate_click": 0,
+      "ctr": 0,
+      "scroll_50_rate": 0.75,
+      "median_time_on_page_s": 11
+    },
+    {
+      "path": "/gear/water/best-backpacking-water-filters/",
+      "article_view": 1,
+      "affiliate_click": 0,
+      "ctr": 0,
+      "scroll_50_rate": 0,
+      "median_time_on_page_s": 27
+    },
+    {
+      "path": "/gear/cooking/best-canister-stoves-backpacking/",
+      "article_view": 1,
+      "affiliate_click": 0,
+      "ctr": 0,
+      "scroll_50_rate": 0,
+      "median_time_on_page_s": 28
+    },
+    {
+      "path": "/guides/sleeping-bag-temperature-ratings-explained/",
+      "article_view": 0,
+      "affiliate_click": 0,
+      "ctr": 0,
+      "scroll_50_rate": 0,
+      "median_time_on_page_s": null
+    }
+  ],
+  "notes": "Week 1 post-launch. Traffic remains negligible and below any measurable floor. 7d window (2026-07-21..28): article_view=5 total, all $virt_traffic_type=Regular, ALL timestamped 2026-07-21T17:40..2026-07-22T04:25 — i.e. zero article_views in the most recent 5 days; the counts are residual launch/QA traffic, not organic demand. Per-article article_view: best-ultralight-trekking-pole-tents=2, how-to-fit-a-backpack=1, best-backpacking-water-filters=1, best-canister-stoves-backpacking=1, sleeping-bag-temperature-ratings-explained=0. affiliate_click, email_signup, comparison_table_sort remain ABSENT from the project taxonomy (never fired since launch) — CTR is therefore 0 by construction, not a measured conversion signal. Supporting raw 7d counts: scroll_depth=72 (66 unattributed to any article_slug; only tents=2 and how-to-fit-a-backpack=4 carry a slug), time_on_page=7 (3 unattributed), $pageview=48. scroll_50_rate and median_time_on_page_s are computed from 1-4 attributed samples per slug and are statistical noise, recorded for completeness only. Every metric is 2+ orders of magnitude below the L-008 threshold (>=200 article_views/arm) required to baseline or judge any experiment. No article crossed ~200 views, so the D-003 trigger condition is not met; 0 experiments evaluated (none active) and 0 registered this run (see decision-log D-004). PostHog reachable, project id 465974 (org Almura, 'Default project'); HeavyHiker events confirmed present."
+}
