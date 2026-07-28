@@ -2,15 +2,15 @@ import { defineCollection, z } from 'astro:content';
 import { glob } from 'astro/loaders';
 
 export const CATEGORIES = [
-  'shelters',
-  'sleep-systems',
-  'backpacks',
-  'cooking',
-  'water',
-  'clothing',
-  'footwear',
-  'navigation-safety',
-  'tools-repair',
+  'dishwashers',
+  'refrigerators',
+  'ranges',
+  'wall-ovens',
+  'washers',
+  'dryers',
+  'microwaves',
+  'range-hoods',
+  'water-heaters',
 ] as const;
 
 const priceBand = z.enum(['$', '$$', '$$$']);
@@ -26,13 +26,13 @@ const product = z.object({
   affiliateUrl: z.string().regex(/^[a-z0-9-]+$/, 'affiliateUrl must be a registry key (kebab-case), never a raw URL'),
   affiliateProgram: z.string().min(1),
   priceBand,
-  /** Manufacturer-published weight in ounces. null = "not published" — never guess. */
-  weightOz: z.number().positive().nullable(),
+  /** Manufacturer-published overall width in inches — the "does it fit" spec. null = "not published" — never guess. */
+  widthInches: z.number().positive().nullable(),
   keySpecs: z.record(z.string(), z.string()),
   bestFor: z.string().min(1),
   pros: z.array(z.string()).min(2),
   cons: z.array(z.string()).min(1),
-  award: z.enum(['top-pick', 'budget-pick', 'lightweight-pick']).nullable().default(null),
+  award: z.enum(['top-pick', 'budget-pick', 'efficiency-pick']).nullable().default(null),
 });
 
 const articles = defineCollection({

@@ -11,7 +11,7 @@ Render order (layout handles 1–3 and 8–10 automatically from frontmatter; th
 
 1. Title + meta line + affiliate disclosure (above the fold)
 2. Jump-link table of contents (JumpNav — automatic)
-3. **Verdict box** (top pick / budget pick / lightweight pick) + sortable spec table
+3. **Verdict box** (top pick / budget pick / efficiency pick) + sortable spec table
    (`verdictPosition: top` unless an experiment says otherwise)
 4. Intro: primary keyword and the direct answer within the first 100 words; who this
    comparison is for

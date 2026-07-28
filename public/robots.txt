@@ -1,4 +1,4 @@
-# HeavyHiker — all crawlers welcome, including AI assistants.
+# Appliance Ledger — all crawlers welcome, including AI assistants.
 # Machine-readable site guide: /AffiliateSite/llms.txt
 
 User-agent: *

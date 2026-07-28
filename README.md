@@ -1,12 +1,12 @@
-# HeavyHiker
+# Appliance Ledger
 
-> Backpacking gear, weighed and verified.
+> Major appliances, specced and verified.
 
-An autonomous affiliate site about backpacking gear — exclusively gear carried on-foot into the
-backcountry — maintained by five scheduled Claude Code agents. Astro + Tailwind, static output,
-deployed to GitHub Pages, measured with PostHog, guarded by an integrity check that fails the
-build on fabricated experience, invented specs, duplicate keywords, or unregistered affiliate
-links.
+An autonomous affiliate site about major home appliances — dishwashers, refrigerators, ranges,
+wall ovens, washers, dryers, microwaves, range hoods, and water heaters — maintained by a set of
+scheduled Claude Code agents. Astro + Tailwind, static output, deployed to GitHub Pages, measured
+with PostHog, guarded by an integrity check that fails the build on fabricated experience, invented
+specs, duplicate keywords, or unregistered affiliate links.
 
 - **Brand definition:** [`BRAND.md`](./BRAND.md)
 - **Agent system:** [`agents/README.md`](./agents/README.md)
@@ -43,17 +43,18 @@ repo **Settings → Pages → Source: GitHub Actions**.
 
 ## Affiliate program signup (manual, one-time each)
 
-Every monetized link resolves through `src/data/affiliate-links.json`. All 9 seed entries are
+Every monetized link resolves through `src/data/affiliate-links.json`. All seed entries are
 `PENDING_AFFILIATE_ID` (the site renders their manufacturer `fallbackUrl` until then — still
 tagged `rel="sponsored"`). To activate earnings:
 
-1. **AvantLink** (Zpacks and many cottage brands): apply at avantlink.com/affiliates — needs a
-   live site with real content (you have one) and a traffic story.
-2. **REI Co-op** (via AvantLink): apply through REI's affiliate page; approval is separate from
-   AvantLink membership.
-3. **Amazon Associates**: affiliate-program.amazon.com — note the 180-day/3-sale qualification
-   window; don't apply until you expect actual clicks.
-4. **ShareASale** (Garage Grown Gear and others): shareasale.com.
+1. **Amazon Associates**: affiliate-program.amazon.com — broad appliance catalog; note the
+   180-day/3-sale qualification window; don't apply until you expect actual clicks.
+2. **The Home Depot** (via Impact): hdaffiliates.homedepot.com — strong major-appliance selection
+   and in-stock local availability.
+3. **Lowe's** (via Impact/CJ) and **Best Buy** (via Impact/CJ): apply through each retailer's
+   affiliate page; appliance categories convert well.
+4. **AJ Madison** (via AvantLink/CJ): appliance specialist with deep catalog coverage for the
+   models the roundups compare.
 
 When approved, replace the matching `"url": "PENDING_AFFILIATE_ID"` with your tagged deep link.
 Never inline affiliate URLs in articles — the integrity check will fail the build.

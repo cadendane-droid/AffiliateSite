@@ -1,7 +1,7 @@
-export const SITE_NAME = 'HeavyHiker';
-export const SITE_TAGLINE = 'Stop hiking heavy. Gear weighed, verified, and worth its place in your pack.';
+export const SITE_NAME = 'Appliance Ledger';
+export const SITE_TAGLINE = 'Major appliances, specced and verified — so the machine you buy once actually fits and does the job.';
 export const SITE_PROMISE =
-  'Every piece of backpacking gear here is evaluated by the numbers — verified weight, packed size, and durability evidence — so you can build a lighter pack without gambling on marketing copy.';
+  'Every appliance here is evaluated by the numbers — verified fit dimensions, real noise and energy figures, and owner-reported reliability — so you can replace a dishwasher, range, or fridge once, correctly, without gambling on marketing copy.';
 
 /**
  * Email capture is stubbed until a provider is chosen.
@@ -20,67 +20,67 @@ export interface CategoryMeta {
 
 export const CATEGORY_META: CategoryMeta[] = [
   {
-    slug: 'shelters',
-    title: 'Shelters',
-    blurb: 'Tents, tarps, and bivies you carry on your back.',
+    slug: 'dishwashers',
+    title: 'Dishwashers',
+    blurb: 'Built-in and portable dishwashers, rated by noise and fit.',
     intro:
-      'A backpacking shelter is a three-way trade between weight, livable space, and weather protection — and manufacturers only advertise the two their product wins. We list trail weight (what you actually carry) alongside packaged weight, note whether the pitch needs trekking poles, and flag single-wall condensation behavior that spec sheets never mention. Floor dimensions are quoted from manufacturer drawings, not marketing "sleeps 2" claims.',
+      'A dishwasher is a three-way trade between how quiet it is, how well it dries, and whether it clears your cabinet opening — and the box only advertises the one it wins. We lead with the rated noise level in dBA (the number that decides whether you can run it during dinner), the drying method (heated element vs. condensation vs. fan-assisted, which owner reviews argue about most), and the true cutout width, because "24-inch" models range from 23.5 to 24 inches and the half-inch is what fails an install. Cycle time and third-rack layout are quoted from manufacturer specs, not from the marketing bullet.',
   },
   {
-    slug: 'sleep-systems',
-    title: 'Sleep Systems',
-    blurb: 'Sleeping bags, quilts, and pads rated honestly.',
+    slug: 'refrigerators',
+    title: 'Refrigerators',
+    blurb: 'French-door, side-by-side, and top-freezer fridges by fit and capacity.',
     intro:
-      'Sleep systems are where cold, miserable nights come from — usually because a "20°F" bag was a survival rating, not a comfort rating. We report ISO/EN comfort and limit ratings separately when published, list fill power and fill weight rather than trusting loft claims, and give pad R-values from the ASTM standard test. Weight is quoted for the size actually tested, not the shortest one in the lineup.',
+      'The number that sinks a refrigerator purchase is fit: not just cutout width, height, and depth, but door-swing and handle clearance in a real kitchen. We separate counter-depth from standard-depth, report usable capacity against advertised total capacity (they are never the same), and list the annual energy figure from the EnergyGuide label rather than trusting an ENERGY STAR badge alone. Ice-maker and water-line requirements are called out, because they are the retrofit most buyers forget.',
   },
   {
-    slug: 'backpacks',
-    title: 'Backpacks',
-    blurb: 'Packs from ultralight framebags to load haulers.',
+    slug: 'ranges',
+    title: 'Ranges & Cooktops',
+    blurb: 'Gas, electric, and induction ranges and cooktops.',
     intro:
-      'Pack choice follows everything else: buy the pack last, after you know your base weight. What matters is verified empty weight, realistic max comfortable load (not the marketing max), torso-length sizing range, and fabric durability evidence from owner reports. We treat removable-feature weights (brain, frame sheet, hip belt) explicitly, because "2 lb pack" often means "3 lb pack as shipped."',
+      'Fuel type decides everything before features do: a gas range needs a gas line, a standard electric range needs a 240-volt circuit, and induction needs both the circuit and cookware a magnet sticks to. We report the actual cutout width (30 inches is standard but not universal), oven capacity in cubic feet, and burner or element output in BTU or watts — including whether the "power burner" number applies to one burner or all of them. Self-clean method and whether the oven is true convection are quoted from the spec sheet.',
   },
   {
-    slug: 'cooking',
-    title: 'Cooking',
-    blurb: 'Stoves, pots, and fuel strategy for the trail.',
+    slug: 'wall-ovens',
+    title: 'Wall Ovens',
+    blurb: 'Single and double built-in wall ovens.',
     intro:
-      'Backcountry kitchens are judged in grams and boil times — but wind performance is the spec that decides whether you eat hot food, and it rarely appears on the box. We compare burner weight, published boil times with the test conditions attached, simmer control, and pot-stability geometry. Fuel type trade-offs (canister vs. alcohol vs. esbit) are covered in guides, not buried in product blurbs.',
+      'Wall ovens are the least forgiving appliance to fit: the cabinet cutout height, width, and depth must match the model within a fraction of an inch, and a double oven that is an inch too tall is a returned oven. We lead with the full cutout dimensions and electrical requirement, then usable cavity capacity, true (rear-fan) convection versus a fan-only "convection" setting, and the owner-reported reliability of the touch controls that tend to fail first.',
   },
   {
-    slug: 'water',
-    title: 'Water',
-    blurb: 'Filters, purifiers, and carry systems.',
+    slug: 'washers',
+    title: 'Washing Machines',
+    blurb: 'Front-load and top-load washers by capacity and noise.',
     intro:
-      'Every backcountry filter sold today will stop bacteria and protozoa; the honest differences are flow rate as the filter clogs, freeze vulnerability, field cleanability, and the threading/compatibility ecosystem it locks you into. We report manufacturer-rated filter life with the caveat it deserves, and we treat "virus-rated" claims as the niche spec they are for North American backpacking.',
+      'Front-load versus top-load is the first fork, and it drives everything downstream: capacity, spin speed, water and energy use, and whether the unit can stack. We report tub capacity in cubic feet against the load you actually wash, maximum spin RPM (which decides how wet clothes reach the dryer), and the vibration and noise figures that matter in a second-floor or thin-wall laundry. Stackability and door-hinge side are called out because both are install-blockers.',
   },
   {
-    slug: 'clothing',
-    title: 'Clothing',
-    blurb: 'Layers that earn their weight in your pack.',
+    slug: 'dryers',
+    title: 'Clothes Dryers',
+    blurb: 'Electric, gas, vented, and heat-pump dryers.',
     intro:
-      'Clothing is the easiest place to carry a pound you never wear. We evaluate insulation by fill weight and shell fabric rather than brand mythology, rain gear by hydrostatic head and breathability numbers where published, and base layers by fabric weight (gsm). The question for every garment: what does it do that a layer you already own does not?',
+      'A dryer choice is really a venting and power choice: vented electric needs a 240-volt circuit and a duct run, gas needs a line, and a ventless heat-pump dryer trades longer cycles for no duct and far lower energy use. We match dryer capacity to the paired washer (an undersized dryer is a slow dryer), report the energy figure honestly, and flag the 240V-versus-120V distinction on heat-pump models that surprises buyers expecting a standard outlet.',
   },
   {
-    slug: 'footwear',
-    title: 'Footwear',
-    blurb: 'Trail runners, boots, and what the miles do to them.',
+    slug: 'microwaves',
+    title: 'Microwaves',
+    blurb: 'Over-the-range, countertop, and built-in microwaves.',
     intro:
-      'The trail-runner-versus-boot argument is settled by your pack weight, your ankles, and your terrain — not by anyone\'s marketing. We list verified single-shoe weights by size where published, stack height and drop, and the owner-reported durability patterns (upper blowouts, midsole packout mileage) that determine real cost per mile.',
+      'Over-the-range microwaves do two jobs, and the second one — venting the range below — is where they quietly fail: many move air through a recirculating filter that vents nothing outside. We report exhaust CFM and whether it can be ducted, cooking wattage (the number tied to actual heating speed), interior cubic-foot capacity against the footprint it occupies, and, for built-ins, the exact cutout and trim-kit requirement.',
   },
   {
-    slug: 'navigation-safety',
-    title: 'Navigation & Safety',
-    blurb: 'Maps, satellite messengers, headlamps, first aid.',
+    slug: 'range-hoods',
+    title: 'Range Hoods',
+    blurb: 'Under-cabinet, wall-mount, and insert range hoods.',
     intro:
-      'This is the category where failure modes matter more than features. We evaluate satellite messengers by subscription cost structure and antenna performance reports, headlamps by tested runtime at a stated brightness (not peak-lumen marketing), and first-aid kits by what is actually inside them versus their weight. Redundancy recommendations are explicit about what is safety-critical and what is preference.',
+      'A range hood is bought on one honest number — how much air it actually moves, ducted, against the noise it makes doing it — and both are routinely overstated. We report CFM with the duct assumption stated, noise in sones at the speed you will actually use (not the whisper-quiet lowest setting), the width relative to the cooktop it must cover, and whether high-CFM models trip your local make-up-air code, which is the permit issue most buyers never hear about until inspection.',
   },
   {
-    slug: 'tools-repair',
-    title: 'Tools & Repair',
-    blurb: 'Trowels, knives, and field-repair kits.',
+    slug: 'water-heaters',
+    title: 'Water Heaters',
+    blurb: 'Tank and tankless water heaters by capacity and fuel.',
     intro:
-      'Small items are where base weight quietly bloats: a 7 oz knife doing a 0.7 oz knife\'s job. We compare tools by the task they must survive — digging in rooty soil, cutting cord, patching a pad at 2 a.m. — with verified weights and materials. Multi-tools are evaluated against carrying the two single-purpose items they replace.',
+      'Tank versus tankless is not a simple upgrade: tankless delivers endless hot water but is rated in gallons-per-minute at a given temperature rise, and undersizing one is how a "endless" heater runs cold in winter. We report first-hour rating for tanks and GPM at a stated temperature rise for tankless, the fuel and venting requirement (gas, standard electric, or heat-pump), and the UEF efficiency figure that determines the operating cost the sticker price hides.',
   },
 ];
 

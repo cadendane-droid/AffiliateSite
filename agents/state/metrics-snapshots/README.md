@@ -9,7 +9,7 @@ Owned by **04-seo**. One file per run: `YYYY-MM-DD.json` with shape:
   "totals": { "article_view": 0, "affiliate_click": 0, "email_signup": 0 },
   "byArticle": [
     {
-      "path": "/gear/shelters/best-ultralight-trekking-pole-tents/",
+      "path": "/appliances/dishwashers/best-24-inch-built-in-dishwashers/",
       "article_view": 0,
       "affiliate_click": 0,
       "ctr": 0,

@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * HeavyHiker integrity check — runs before every build (npm run build) and in CI.
+ * Appliance Ledger integrity check — runs before every build (npm run build) and in CI.
  * The build FAILS if any rule below is violated. Agents: these rules are
  * non-negotiable and may never be weakened (see agents/05-meta.md hard limits).
  *
@@ -48,13 +48,14 @@ const FABRICATED_EXPERIENCE = [
   /\bour (?:own )?testing\b/i,
   /\bwe (?:personally )?used\b/i,
   /\bI (?:personally )?used\b/i,
-  /\bafter \d[\d,]* miles\b/i,
-  /\bwe wore\b/i,
-  /\bwe carried\b/i,
-  /\bwe took (?:it|them|this|these) (?:out|on|into)\b/i,
+  /\bafter \d[\d,]* (?:loads|cycles|washes)\b/i,
+  /\bwe installed\b/i,
+  /\bwe ran (?:it|them|this|these|\d)\b/i,
+  /\bwe (?:washed|dried|cooked|baked)\b/i,
+  /\bin our (?:kitchen|laundry|home|lab)\b/i,
   /\bour testers?\b/i,
   /\bhands-on (?:test|review)/i,
-  /\bwe field-?tested\b/i,
+  /\bwe (?:bench-?|field-?)tested\b/i,
   /\bput (?:it|them|this) through its paces\b/i,
 ];
 
@@ -88,8 +89,8 @@ const URGENCY = [
 
 // raw merchant/affiliate hrefs never belong in article bodies (registry only)
 const RAW_MERCHANT_LINK = [
-  /\]\(https?:\/\/(?:www\.)?(?:amazon\.[a-z.]+|amzn\.to|rei\.com|backcountry\.com|avantlink\.com|shareasale\.com|awin1\.com)/i,
-  /href=["']https?:\/\/(?:www\.)?(?:amazon\.[a-z.]+|amzn\.to|rei\.com|backcountry\.com|avantlink\.com|shareasale\.com|awin1\.com)/i,
+  /\]\(https?:\/\/(?:www\.)?(?:amazon\.[a-z.]+|amzn\.to|homedepot\.com|lowes\.com|bestbuy\.com|ajmadison\.com|wayfair\.com|shareasale\.com|awin1\.com|dpbolvw\.net|anrdoezrs\.net|impact-radius|avantlink\.com)/i,
+  /href=["']https?:\/\/(?:www\.)?(?:amazon\.[a-z.]+|amzn\.to|homedepot\.com|lowes\.com|bestbuy\.com|ajmadison\.com|wayfair\.com|shareasale\.com|awin1\.com|dpbolvw\.net|anrdoezrs\.net|impact-radius|avantlink\.com)/i,
 ];
 
 const scanPatterns = (file, text, patterns, rule, label) => {
@@ -147,8 +148,8 @@ for (const file of articleFiles) {
     if (!registryKeys.has(p.affiliateUrl)) {
       fail(rel, 'rule-6', `product "${p.name}" affiliateUrl "${p.affiliateUrl}" not in affiliate-links.json registry`);
     }
-    if (typeof p.weightOz === 'string') {
-      fail(rel, 'rule-3', `product "${p.name}" weightOz is a string — unknown weights must be null (renders "not published")`);
+    if (typeof p.widthInches === 'string') {
+      fail(rel, 'rule-3', `product "${p.name}" widthInches is a string — unknown widths must be null (renders "not published")`);
     }
   }
 
@@ -172,7 +173,7 @@ for (const file of pageFiles) {
 // Rule 2 — disclosure must be wired into every template that renders products
 const mustDisclose = [
   'src/layouts/ArticleLayout.astro',
-  'src/pages/gear/[category]/index.astro',
+  'src/pages/appliances/[category]/index.astro',
 ];
 for (const rel of mustDisclose) {
   const p = join(ROOT, rel);

@@ -13,16 +13,17 @@ export function url(path: string): string {
 
 /** Canonical article path for a collection entry's frontmatter. */
 export function articlePath(contentType: string, category: string, slug: string): string {
-  if (contentType === 'roundup') return `/gear/${category}/${slug}/`;
+  if (contentType === 'roundup') return `/appliances/${category}/${slug}/`;
   if (contentType === 'review') return `/reviews/${slug}/`;
   return `/guides/${slug}/`;
 }
 
-export function ozToGrams(oz: number): number {
-  return Math.round(oz * 28.3495);
+/** Numeric sort key for a width; nulls sort last. */
+export function widthSortValue(widthInches: number | null): number {
+  return widthInches === null ? Number.MAX_SAFE_INTEGER : widthInches;
 }
 
-export function formatWeight(weightOz: number | null): string {
-  if (weightOz === null) return 'not published';
-  return `${weightOz} oz / ${ozToGrams(weightOz)} g`;
+export function formatWidth(widthInches: number | null): string {
+  if (widthInches === null) return 'not published';
+  return `${widthInches} in`;
 }

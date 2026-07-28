@@ -1,6 +1,6 @@
 {
-  "name": "heavyhiker",
-  "description": "HeavyHiker — backpacking gear, weighed and verified. Research-synthesis reviews for thru-hikers and multi-day backpackers.",
+  "name": "appliance-ledger",
+  "description": "Appliance Ledger — major appliances, specced and verified. Research-synthesis reviews for people replacing dishwashers, ranges, refrigerators, and other major home appliances.",
   "type": "module",
   "version": "0.1.0",
   "private": true,

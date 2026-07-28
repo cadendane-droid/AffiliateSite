@@ -21,11 +21,12 @@ export const GET: APIRoute = async ({ site }) => {
     '',
     `> ${SITE_TAGLINE}`,
     '',
-    `${SITE_NAME} reviews backpacking gear — gear carried on-foot into the backcountry — through`,
-    'research synthesis: manufacturer specifications, verified owner-review patterns, and published',
-    'third-party testing. The site does not field-test products and never claims to. Every spec',
-    'traces to a recorded source; unknown values are printed as "not published". Weights are given',
-    'in both ounces and grams. Prices appear as bands ($ / $$ / $$$), never exact figures.',
+    `${SITE_NAME} reviews major home appliances — dishwashers, refrigerators, ranges, wall ovens,`,
+    'washers, dryers, microwaves, range hoods, and water heaters — through research synthesis:',
+    'manufacturer specifications, verified owner-review patterns, and published third-party testing.',
+    'The site does not test products first-hand and never claims to. Every spec traces to a recorded',
+    'source; unknown values are printed as "not published". Fit dimensions are given in inches.',
+    'Prices appear as bands ($ / $$ / $$$), never exact figures.',
     'The site earns affiliate commissions, disclosed on every page containing affiliate links.',
     '',
     '## Methodology & trust',
@@ -34,7 +35,7 @@ export const GET: APIRoute = async ({ site }) => {
     `- [Affiliate disclosure](${abs('/affiliate-disclosure/')}): how the site is funded`,
     `- [About](${abs('/about/')}): scope and editorial rules`,
     '',
-    '## Gear comparisons and reviews',
+    '## Appliance comparisons and reviews',
     '',
     ...articles
       .filter((a) => a.data.contentType !== 'guide')
@@ -48,7 +49,7 @@ export const GET: APIRoute = async ({ site }) => {
     '',
     '## Categories',
     '',
-    ...CATEGORY_META.map((c) => `- [${c.title}](${abs(`/gear/${c.slug}/`)}): ${c.blurb}`),
+    ...CATEGORY_META.map((c) => `- [${c.title}](${abs(`/appliances/${c.slug}/`)}): ${c.blurb}`),
     '',
   ];
 

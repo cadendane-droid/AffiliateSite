@@ -65,7 +65,7 @@ agents concurrently — they share git state.
 | `agents/state/agent-runs.log` | append | append | append | append | append |
 | `agents/state/decision-log.md` | append | append | append | append + review | append |
 | `agents/state/learnings.md` | read | read | read | **write** | append |
-| push to `main` | — | — | **yes** | yes (green only) | yes |
+| push to `main` | staging only | staging only | **yes** | yes (green only) | yes |
 
 **06-ai-search** (weekly): reads everything; writes `robots.txt` (AI directives), article edits
 (answer-phrasing/FAQ only), decision-log, learnings, runs log; pushes on green. 05-meta may edit
@@ -78,6 +78,16 @@ timestamped, source-cited reports to `agents/state/meta-audits/`; verdicts SOUND
 QUESTIONABLE / UNSOUND / FLAGRANT. Only power beyond reporting: `git revert` of a FLAGRANT
 (hard-limit-violating) meta commit. Human-owned file; 05-meta may never edit it — the auditor
 watches meta, not the reverse.
+
+**All agents push to `origin/main`** — they must, because each runs as a separate scheduled
+session on a fresh checkout (see `routines.md`), so file-based handoffs only work if every stage's
+output reaches the shared remote. "staging only" (01-research, 02-writer) means the push carries
+pipeline/state artifacts (`content-pipeline/`, `src/data/affiliate-links.json` appends, state
+logs) but **never** an article under `src/content/articles/`. The publisher is still the only
+agent that publishes an article to the live site; 04-seo and 05-meta push edits to it only on a
+green build. Every push obeys the same discipline (green `npm run build`, rebase-retry-once, never
+force-push — `00-common.md` §4). There is no long-lived `pipeline` or per-agent branch: everyone
+works on `main`, which is what the orientation step (`git pull --rebase origin main`) assumes.
 
 "—" = must never touch. Everything not listed: read-only for everyone, writable by humans.
 

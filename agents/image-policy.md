@@ -14,17 +14,17 @@ Applies to every agent (03-publisher assigns imagery; others reference it).
    Replace with datafeed imagery when the program approves.
 3. **Category placeholder SVGs** in `public/images/placeholders/` — the fallback when no
    verified product image exists. Products without one render an honest "photo pending" note.
-4. **Original diagrams** generated from spec data (e.g., a weight-comparison bar chart built
+4. **Original diagrams** generated from spec data (e.g., a width/noise-comparison bar chart built
    from the article's own frontmatter numbers). Must be reproducible from sourced data.
 
 ## Forbidden — no exceptions
 - Publishing any product image whose content was not verified as the exact product
-- Any image that depicts or implies *our* first-hand use of a product (staged "field photos,"
-  AI-generated hero shots of gear in the wild presented as real, hands holding products)
+- Any image that depicts or implies *our* first-hand use of a product (staged "installed in our
+  kitchen" photos, AI-generated hero shots of appliances presented as real, hands operating products)
 - Stock photography presented as product photography
 - AI-generated images of specific real products (misrepresents the product; spec-accurate
   diagrams are the honest alternative)
 
-Alt text: factual description only ("Durston X-Mid 2 product image, manufacturer photo" or
-"placeholder graphic for shelters category") — never fabricated context ("our test setup at
-camp").
+Alt text: factual description only ("Bosch 300 Series dishwasher, manufacturer product photo" or
+"placeholder graphic for dishwashers category") — never fabricated context ("our test install in
+the kitchen").

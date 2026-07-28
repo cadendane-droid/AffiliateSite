@@ -25,9 +25,9 @@ const reviewedProducts = articles.flatMap((a) => a.data.products);
 const hasAffiliate = reviewedProducts.length > 0;
 ---
 
-<BaseLayout title={`${meta.title} — Backpacking ${meta.title} Reviews`} description={meta.intro.slice(0, 160)} category={category}>
+<BaseLayout title={`${meta.title} — Reviews & Comparisons`} description={meta.intro.slice(0, 160)} category={category}>
   <div class="mx-auto max-w-5xl px-4 py-8">
-    <Breadcrumbs crumbs={[{ label: 'Home', href: '/' }, { label: 'Gear', href: '/gear/' }, { label: meta.title }]} />
+    <Breadcrumbs crumbs={[{ label: 'Home', href: '/' }, { label: 'Appliances', href: '/appliances/' }, { label: meta.title }]} />
     <h1 class="mt-4 text-3xl font-bold tracking-tight">{meta.title}</h1>
     <p class="mt-3 max-w-3xl text-ink-soft leading-relaxed">{meta.intro}</p>
 

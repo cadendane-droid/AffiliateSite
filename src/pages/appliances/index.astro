@@ -1,0 +1,25 @@
+---
+import BaseLayout from '@layouts/BaseLayout.astro';
+import Breadcrumbs from '@components/Breadcrumbs.astro';
+import { url } from '@lib/url';
+import { CATEGORY_META } from '@data/site';
+---
+
+<BaseLayout title="All Appliance Categories" description="Every major appliance category we cover: dishwashers, refrigerators, ranges and cooktops, wall ovens, washers, dryers, microwaves, range hoods, and water heaters.">
+  <div class="mx-auto max-w-5xl px-4 py-8">
+    <Breadcrumbs crumbs={[{ label: 'Home', href: '/' }, { label: 'Appliances' }]} />
+    <h1 class="mt-4 text-3xl font-bold tracking-tight">Appliance categories</h1>
+    <p class="mt-2 max-w-2xl text-ink-soft">
+      Nine categories, one lens: verified fit, real noise and energy numbers, and owner-reported
+      reliability. If it plugs in and you only buy it when the old one dies, it belongs here.
+    </p>
+    <div class="mt-6 grid gap-3 sm:grid-cols-3">
+      {CATEGORY_META.map((c) => (
+        <a href={url(`/appliances/${c.slug}/`)} class="group rounded-sm border border-rule bg-paper p-4 hover:border-rust">
+          <p class="font-bold group-hover:text-rust">{c.title}</p>
+          <p class="mt-1 text-sm text-ink-soft">{c.blurb}</p>
+        </a>
+      ))}
+    </div>
+  </div>
+</BaseLayout>

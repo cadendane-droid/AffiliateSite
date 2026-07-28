@@ -9,13 +9,13 @@ const guides = (await getCollection('articles', ({ data }) => !data.draft && dat
 );
 ---
 
-<BaseLayout title="Backpacking Guides" description="Non-commercial skills and knowledge guides for thru-hikers and multi-day backpackers: fit, temperature ratings, base weight, and trail know-how.">
+<BaseLayout title="Appliance Buying Guides" description="Non-commercial knowledge guides for major-appliance buyers: how to measure a cutout, decode decibel and energy ratings, and understand fuel and venting requirements.">
   <div class="mx-auto max-w-5xl px-4 py-8">
     <Breadcrumbs crumbs={[{ label: 'Home', href: '/' }, { label: 'Guides' }]} />
     <h1 class="mt-4 text-3xl font-bold tracking-tight">Guides</h1>
     <p class="mt-2 max-w-2xl text-ink-soft">
-      Knowledge, not products. These guides carry no affiliate links — they exist so the gear
-      recommendations elsewhere on the site land on informed readers.
+      Knowledge, not products. These guides carry no affiliate links — they exist so the appliance
+      recommendations elsewhere on the site land on informed buyers.
     </p>
     <div class="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
       {guides.map((g) => <ArticleCard article={g} />)}

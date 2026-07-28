@@ -1,7 +1,7 @@
 @import "tailwindcss";
 
 @theme {
-  /* Trail palette: fog, spruce, moss, campfire */
+  /* Ledger palette: paper, ink, rust accent, deep-green highlight */
   --color-paper: #f6f5ee;
   --color-paper-dark: #eae8da;
   --color-ink: #222a20;

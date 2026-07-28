@@ -17,8 +17,8 @@ function productLd(p: Article['products'][number], canonicalUrl?: string) {
     '@type': 'Product',
     name: p.name,
     brand: { '@type': 'Brand', name: p.brand },
-    ...(p.weightOz !== null
-      ? { weight: { '@type': 'QuantitativeValue', value: p.weightOz, unitCode: 'ONZ' } }
+    ...(p.widthInches !== null
+      ? { width: { '@type': 'QuantitativeValue', value: p.widthInches, unitCode: 'INH' } }
       : {}),
     ...(image && canonicalUrl ? { image: new URL(url(image.src), canonicalUrl).toString() } : {}),
     description: `${p.bestFor} (${PRICE_BAND_TEXT[p.priceBand]} price band)`,

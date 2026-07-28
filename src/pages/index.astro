@@ -16,9 +16,9 @@ const newest = articles.slice(0, 6);
   <!-- Hero -->
   <section class="border-b border-rule topo-bg">
     <div class="mx-auto max-w-5xl px-4 py-14 sm:py-20">
-      <p class="font-mono text-xs uppercase tracking-widest text-rust">Backpacking gear, weighed and verified</p>
+      <p class="font-mono text-xs uppercase tracking-widest text-rust">Major appliances, specced and verified</p>
       <h1 class="mt-3 max-w-3xl text-3xl sm:text-5xl font-bold leading-tight tracking-tight">
-        Build a lighter pack without gambling on marketing copy.
+        Replace it once, correctly, without gambling on marketing copy.
       </h1>
       <p class="mt-4 max-w-2xl text-lg text-ink-soft leading-relaxed">{SITE_PROMISE}</p>
     </div>
@@ -30,18 +30,18 @@ const newest = articles.slice(0, 6);
       <h2 class="text-sm font-bold uppercase tracking-widest text-ink-soft">Start here</h2>
       <div class="mt-3 grid gap-4 sm:grid-cols-3 text-sm">
         <div>
-          <p class="font-bold">New to backpacking?</p>
-          <p class="mt-1 text-ink-soft">Learn how a pack should actually fit before you spend anything.</p>
-          <a href={url('/guides/how-to-fit-a-backpack/')} class="mt-1 inline-block font-medium text-rust underline underline-offset-2">How to fit a backpack →</a>
+          <p class="font-bold">Buying your first big appliance?</p>
+          <p class="mt-1 text-ink-soft">Measure the opening correctly before you spend anything — it's the #1 return reason.</p>
+          <a href={url('/guides/how-to-measure-for-a-new-appliance/')} class="mt-1 inline-block font-medium text-rust underline underline-offset-2">How to measure for a new appliance →</a>
         </div>
         <div>
           <p class="font-bold">Decoding spec sheets?</p>
-          <p class="mt-1 text-ink-soft">Temperature ratings are the most misread number in gear.</p>
-          <a href={url('/guides/sleeping-bag-temperature-ratings-explained/')} class="mt-1 inline-block font-medium text-rust underline underline-offset-2">Temperature ratings, explained →</a>
+          <p class="mt-1 text-ink-soft">Decibel ratings are the most misread number on a dishwasher box.</p>
+          <a href={url('/guides/dishwasher-decibel-ratings-explained/')} class="mt-1 inline-block font-medium text-rust underline underline-offset-2">Dishwasher dB ratings, explained →</a>
         </div>
         <div>
           <p class="font-bold">Skeptical of us?</p>
-          <p class="mt-1 text-ink-soft">Good. Read exactly how we evaluate gear — and what we don't do.</p>
+          <p class="mt-1 text-ink-soft">Good. Read exactly how we evaluate appliances — and what we don't do.</p>
           <a href={url('/how-we-review/')} class="mt-1 inline-block font-medium text-rust underline underline-offset-2">How we review →</a>
         </div>
       </div>
@@ -57,11 +57,11 @@ const newest = articles.slice(0, 6);
   </section>
 
   <!-- Category grid -->
-  <section class="mx-auto max-w-5xl px-4 py-10" aria-label="Gear categories">
+  <section class="mx-auto max-w-5xl px-4 py-10" aria-label="Appliance categories">
     <h2 class="text-xl font-bold">Browse by category</h2>
     <div class="mt-4 grid gap-3 sm:grid-cols-3">
       {CATEGORY_META.map((c) => (
-        <a href={url(`/gear/${c.slug}/`)} class="group rounded-sm border border-rule bg-paper p-4 hover:border-rust">
+        <a href={url(`/appliances/${c.slug}/`)} class="group rounded-sm border border-rule bg-paper p-4 hover:border-rust">
           <p class="font-bold group-hover:text-rust">{c.title}</p>
           <p class="mt-1 text-sm text-ink-soft">{c.blurb}</p>
         </a>
