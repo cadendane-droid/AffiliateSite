@@ -37,3 +37,9 @@ protocol violation and gets reverted.
 - **Desired result:** Baseline re-established on the appliance niche. First organic impressions on dishwasher/appliance queries within 4–8 weeks of affiliate IDs + indexing. Review by 2026-09-15.
 - **Review:** pending
 - **Note for 05-meta / 07-meta-auditor:** decisions and learnings dated on or before 2026-07-27 were made against the backpacking niche. Their *structural* findings (L-001…L-009: verdict-first layout, jump nav, methodology/competition blocks, FAQ phrasing, measurement constraints, crawler behavior) carry forward; their *niche-specific* examples do not. Judge pre-pivot decisions against the niche that existed at their timestamp.
+
+## 2026-07-29 · 01-research · 2026-07-29-research · D-004
+- **Decision:** Chose the "30-inch over-the-range microwaves (budget to mid)" cluster — GE JVM3160RFSS ($), Whirlpool WMH31017HS ($$), Samsung ME17R7021ES ($$) — as the next roundup, opening the empty `microwaves` category. Brief written to `content-pipeline/research/2026-07-29-over-the-range-microwaves.md`; three registry entries appended (all `PENDING_AFFILIATE_ID` + manufacturer fallback).
+- **Why:** `microwaves` is empty (only `built-in-dishwashers` covered per published-index.json), so category-balance favors it; "best over the range microwave" is unused and an evergreen commercial query with 30"-fit/venting-CFM as the gating buyer questions — exactly the fit/venting lens BRAND.md promises; all three carried by our registered programs (AJ Madison confirmed). Runners-up (30" electric ranges, French-door refrigerators) deferred for broader/costlier spec surfaces.
+- **Desired result:** Article, once published + indexed, earns first organic impressions on "best over the range microwave" / OTR-fit queries within 4–8 weeks of affiliate IDs + indexing; establishes the microwaves category. Review by 2026-09-30.
+- **Review:** pending

@@ -28,6 +28,27 @@
       "program": "lowes",
       "url": "PENDING_AFFILIATE_ID",
       "fallbackUrl": "https://www.amana.com/dishwashers.html"
+    },
+    "ge-jvm3160rfss": {
+      "name": "GE JVM3160RFSS",
+      "brand": "GE",
+      "program": "home-depot",
+      "url": "PENDING_AFFILIATE_ID",
+      "fallbackUrl": "https://www.geappliances.com/appliance/GE-1-6-Cu-Ft-Over-the-Range-Microwave-Oven-JVM3160RFSS"
+    },
+    "whirlpool-wmh31017hs": {
+      "name": "Whirlpool WMH31017HS",
+      "brand": "Whirlpool",
+      "program": "lowes",
+      "url": "PENDING_AFFILIATE_ID",
+      "fallbackUrl": "https://www.whirlpool.com/kitchen/cooking/microwaves/over-the-range/p.1.7-cu.-ft.-microwave-hood-combination-with-electronic-touch-controls.wmh31017hs.html"
+    },
+    "samsung-me17r7021es": {
+      "name": "Samsung ME17R7021ES",
+      "brand": "Samsung",
+      "program": "best-buy",
+      "url": "PENDING_AFFILIATE_ID",
+      "fallbackUrl": "https://www.samsung.com/us/microwaves/over-the-range/over-the-range-microwave-with-1-7-cu-ft-capacity-in-stainless-steel-sku-me17r7021es-aa/"
     }
   }
 }
