@@ -1,0 +1,32 @@
+{
+  "date": "2026-07-29",
+  "windowDays": 7,
+  "totals": { "article_view": 0, "affiliate_click": 0, "email_signup": 0 },
+  "byArticle": [
+    {
+      "path": "/appliances/dishwashers/best-24-inch-built-in-dishwashers/",
+      "article_view": 0,
+      "affiliate_click": 0,
+      "ctr": 0,
+      "scroll_50_rate": 0,
+      "median_time_on_page_s": 0
+    },
+    {
+      "path": "/guides/how-to-measure-for-a-new-appliance/",
+      "article_view": 0,
+      "affiliate_click": 0,
+      "ctr": 0,
+      "scroll_50_rate": 0,
+      "median_time_on_page_s": 0
+    },
+    {
+      "path": "/guides/dishwasher-decibel-ratings-explained/",
+      "article_view": 0,
+      "affiliate_click": 0,
+      "ctr": 0,
+      "scroll_50_rate": 0,
+      "median_time_on_page_s": 0
+    }
+  ],
+  "notes": "First 04-seo run. Appliance pivot shipped 2026-07-28 (D-003); site is ~1 day old on this niche and not yet indexed, affiliate IDs still PENDING. PostHog (project 465974 'Default project', org Almura; instructions name 'appliance-ledger' but the active project holds our data on host cadendane-droid.github.io) shows 0 article_view on appliance/guide paths in the 7-day window and only 2 $pageview on our host (not on article paths). Events affiliate_click, email_signup, comparison_table_sort are absent from project taxonomy (never ingested). Only historical article_view data is 5 views on cadendane-droid.github.io dated 2026-07-21..07-22 — pre-pivot HeavyHiker (backpacking) content, since removed, so it does NOT map to any current article and is excluded from byArticle. No measurable engagement yet; all metrics honestly zero. No experiments registered this run: with 0 baseline article_views there is nothing to measure a pre/post experiment against, and L-008 requires >=200 views/arm before judging. Query evidence: execute-sql on events over 7/90d windows filtered to our host + /appliances//guides paths."
+}
