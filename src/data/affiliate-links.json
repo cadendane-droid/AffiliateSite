@@ -28,6 +28,27 @@
       "program": "lowes",
       "url": "PENDING_AFFILIATE_ID",
       "fallbackUrl": "https://www.amana.com/dishwashers.html"
+    },
+    "whirlpool-wrfc2036rz": {
+      "name": "Whirlpool WRFC2036RZ",
+      "brand": "Whirlpool",
+      "program": "home-depot",
+      "url": "PENDING_AFFILIATE_ID",
+      "fallbackUrl": "https://www.whirlpool.com/kitchen/refrigeration/refrigerators/french-door.html"
+    },
+    "ge-gwe23gynfs": {
+      "name": "GE GWE23GYNFS",
+      "brand": "GE",
+      "program": "home-depot",
+      "url": "PENDING_AFFILIATE_ID",
+      "fallbackUrl": "https://www.geappliances.com/ge/refrigerators/french-door-refrigerators.htm"
+    },
+    "lg-lrfvc2406s": {
+      "name": "LG LRFVC2406S",
+      "brand": "LG",
+      "program": "best-buy",
+      "url": "PENDING_AFFILIATE_ID",
+      "fallbackUrl": "https://www.lg.com/us/refrigerators"
     }
   }
 }
