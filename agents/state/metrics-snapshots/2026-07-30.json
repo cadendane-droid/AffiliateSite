@@ -1,0 +1,32 @@
+{
+  "date": "2026-07-30",
+  "windowDays": 7,
+  "totals": { "article_view": 0, "affiliate_click": 0, "email_signup": 0 },
+  "byArticle": [
+    {
+      "path": "/appliances/dishwashers/best-24-inch-built-in-dishwashers/",
+      "article_view": 0,
+      "affiliate_click": 0,
+      "ctr": 0,
+      "scroll_50_rate": 0,
+      "median_time_on_page_s": 0
+    },
+    {
+      "path": "/guides/how-to-measure-for-a-new-appliance/",
+      "article_view": 0,
+      "affiliate_click": 0,
+      "ctr": 0,
+      "scroll_50_rate": 0,
+      "median_time_on_page_s": 0
+    },
+    {
+      "path": "/guides/dishwasher-decibel-ratings-explained/",
+      "article_view": 0,
+      "affiliate_click": 0,
+      "ctr": 0,
+      "scroll_50_rate": 0,
+      "median_time_on_page_s": 0
+    }
+  ],
+  "notes": "First-ever 04-seo run; also first baseline snapshot for the appliance site (live since 2026-07-28). ZERO article_view events in the 7-day window. Live site (cadendane-droid.github.io/AffiliateSite/) received only 2 homepage $pageviews (last 2026-07-28), no article paths. PostHog source (project 465974 'Default project', org Almura): article_view exists but its only 5 events + 7 time_on_page events are all dated 2026-07-22, i.e. pre-pivot HeavyHiker/backpacking traffic, not appliance content. affiliate_click and comparison_table_sort are NOT in the project taxonomy (never fired even once) — expected, since all affiliate IDs are PENDING_AFFILIATE_ID and no conversion path is live yet. No experiments evaluated (none active) and none newly registered: with 0 article_views there is no baseline period and L-008's 200-views/arm floor cannot be approached, so any pre/post experiment would be unmeasurable — registering one now would be a forced output, not a measurement. Baseline established; waiting for indexing + affiliate IDs before the experiment loop can begin. drift: PostHog project is 'Default project' (465974), not the 'appliance-ledger' name the 04-seo instructions reference — same events/props, likely just a naming gap; flagged for 05-meta."
+}
